@@ -1,0 +1,19 @@
+.title{
+text-align:center;
+font-size:40px;
+}
+
+.roboto{
+font-family:'Roboto',sans-serif;
+font-size:20px;
+}
+
+.lobster{
+font-family:'Lobster',cursive;
+font-size:25px;
+}
+
+.shadow{
+font-size:30px;
+text-shadow:2px 2px 5px gray;
+}
